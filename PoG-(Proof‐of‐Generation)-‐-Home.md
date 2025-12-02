@@ -43,7 +43,7 @@ None → no trace found
 - Tool signatures → “Strong” signal when ComfyUI, InvokeAI, A1111, etc. sign officially  
 - Batch mode for videos (one cheap transaction for many frames)  
 - 100 % open source, Apache 2.0, no company lock-in
-- ** - Creator anonymity: The on-chain receipt shows only a random Ethereum wallet address — no name, email, or IP. You stay 100 % pseudonymous while proving creation. (Tools can optionally sign for "Strong" trust without revealing you.)**
+- Creator anonymity: **The on-chain receipt shows only a random Ethereum wallet address — no name, email, or IP. You stay 100 % pseudonymous while proving creation. (Tools can optionally sign for "Strong" trust without revealing you.)**
 
 
 ## How to Add It to Your Tool (5–30 minutes)
