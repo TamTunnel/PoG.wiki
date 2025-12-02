@@ -1,4 +1,4 @@
-# PoG v2 — The Simple, Honest, Open Way to Prove an Image or Video Was Made by AI  
+# PoG — The Simple, Honest, Open Way to Prove an Image or Video Was Made by AI  
 
 
 ## The Problem (in plain English)
