@@ -11,6 +11,7 @@ Today there is no easy, open, trustworthy way to answer:
 - Which tool and settings were used?  
 - Was it edited later?  
 - Can the creator prove they made it first?
+- Can the creator still stay anonymous?
 
 Big companies have closed solutions.  
 Open-source had nothing that actually works today.
@@ -42,6 +43,8 @@ None → no trace found
 - Tool signatures → “Strong” signal when ComfyUI, InvokeAI, A1111, etc. sign officially  
 - Batch mode for videos (one cheap transaction for many frames)  
 - 100 % open source, Apache 2.0, no company lock-in
+- ** - Creator anonymity: The on-chain receipt shows only a random Ethereum wallet address — no name, email, or IP. You stay 100 % pseudonymous while proving creation. (Tools can optionally sign for "Strong" trust without revealing you.)**
+
 
 ## How to Add It to Your Tool (5–30 minutes)
 
