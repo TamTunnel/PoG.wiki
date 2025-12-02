@@ -1,5 +1,5 @@
 # PoG v2 — The Simple, Honest, Open Way to Prove an Image or Video Was Made by AI  
-(One single page you can copy-paste into your GitHub Wiki)
+
 
 ## The Problem (in plain English)
 
