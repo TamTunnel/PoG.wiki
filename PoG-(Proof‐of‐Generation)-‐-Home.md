@@ -80,6 +80,21 @@ python verifier/pog_verifier.py suspicious.png
 | Privacy (no raw files)  | 100 %                 | 100 %                 | Varies                  |
 | Anyone can verify       | Drag & drop           | Needs special tools   | Needs their app         |
 
+## Live Gasless Demo – Try It Now!
+No wallet, no gas, no setup.
+
+- **Try it**: [https://pog.lzzo.net](https://pog.lzzo.net)
+- Drop any AI image → get invisible watermark + on-chain proof in seconds
+- Optional: download the watermarked copy
+- Verify the same file instantly on the next tab
+- Source code: [pog-gasless-demo](https://github.com/TamTunnel/pog-gasless-demo)
+
+This demo proves PoG works today and is ready for mass adoption.
+
+Want to help keep it free forever?  
+→ Send Base ETH to `0x97D240c4E2aad5601402726d676ee3Fe2E97EfA6`  
+→ Or [buy me a coffee](https://buymeacoffee.com/tamtunnel)
+
 ## Limitations (we are brutally honest)
 
 - Watermarks can be removed (70–90 % success with one script) → signal drops to Weak  
